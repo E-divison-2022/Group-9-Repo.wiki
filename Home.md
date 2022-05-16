@@ -1,0 +1,11 @@
+# Engineering Exploration E1
+
+
+### Welcome to the KLE E9-ENGINEERING EXPLORATION
+Staff Incharge : DR SRIDHAR IYER
+
+
+|Sr.No| Name | Branch | Address | Hobbies | Photo |
+|-----|------|--------|---------|---------|-------|
+|1. |VISHWANATH MATHAPATI|ELECTRONICS AND COMMUNICATION|ANAND NAGAR 2ND CROSS VADAGAON BELGAVI|PLAYING CRICKET|![WhatsApp Image 2022-05-16 at 6 08 57 PM](https://user-images.githubusercontent.com/105476517/168618612-eb40d0ea-4874-4e77-ab44-a63a892a79f8.jpeg)
+
