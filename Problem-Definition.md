@@ -2,7 +2,7 @@
 Resturant owner wants a smart bin which senses the presence of person and opens the bin.and also seperate  wet and dry waste.
 
 
-## 1.1 TABLE 1: Questions And Answers
+## 1.1 Table 1: Questions And Answers
 
 
 |Sl.no|Questions|Answers|Objectives/Functions/Constraints|
