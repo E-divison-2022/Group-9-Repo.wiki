@@ -15,8 +15,8 @@
 |1|Safety|10|
 |2|Ease of use|8|
 |3|Portability|2|
-|4|Use of Standard parts|
-|5|Cost|
+|4|Use of Standard parts|5|
+|5|Cost|7|
 |6|Score(+)|
 |7|Score(-)|
 |8|Total|
