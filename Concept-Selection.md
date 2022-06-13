@@ -1,6 +1,6 @@
 ## 4.1 Weightage to the objective
 
-|Sl.No|Objective|Weights|
+|Sl.no|Objective|Weights|
 |-----|---------|-------|
 |1|Safety|10|
 |2|Ease of use|9|
@@ -10,7 +10,7 @@
 
 ## 4.2 Pugh Chart
 
-|Sl.No|Design Objective|Weightage|Design 1|Design 2|Design 3|Design 4|
+|Sl.no|Design Objective|Weightage|Design 1|Design 2|Design 3|Design 4|
 |-----|----------------|---------|--------|--------|--------|--------|
 |1|Safety|9|++|++|+|+|
 |2|Ese of use|8|++|++|+|+|
