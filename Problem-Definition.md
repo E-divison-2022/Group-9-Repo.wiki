@@ -73,4 +73,4 @@ Step1:Prepare A List Of Design Functions
 
 ## Problem Definition Version 1.3:
 
-Design a fully automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly .The weight of the dustbin is 5kg (of each box) . And dimensions of dustbin is 4X4 feet . The dustbin should consume maximum of 10kg and cost should not exceed 3500. The other required features are , dustbin should indicate when the smart garbage bin is full like (buzzer or glowing of LED light) . The dustbin should show the buzzer when there is no power supply.
+Design a fully automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 5kg (of each box) . And dimensions of dustbin is 4X4 feet . The dustbin should consume maximum of 10kg and cost should not exceed 3500. The other required features are , dustbin should indicate when the smart garbage bin is full like (buzzer or glowing of LED light) . The dustbin should show the buzzer when there is no power supply.
