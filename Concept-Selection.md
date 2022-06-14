@@ -20,3 +20,7 @@
 |6|Score(+)|
 |7|Score(-)|
 |8|Total|
+
+ 4.3  Concept Selection
+![D1](https://user-images.githubusercontent.com/105476759/173495007-c809963e-9be3-4844-9259-31acafdec604.jpeg)
+
