@@ -41,7 +41,7 @@ Resturant owner wants a smart bin which senses the presence of person and opens 
 
 ## Problem Definition Version 1.1:-
 
-Design a fully-automatic smart garbage bin which is able to identify the wet and dry waste.it should be fixed and user friendly.
+Design a fully-automatic smart garbage bin which is able to identify the wet and dry waste.It should be fixed and user friendly.
 
 
 ## 1.4 Identify Constraints
