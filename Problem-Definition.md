@@ -23,7 +23,7 @@ Resturant owner wants a smart bin which senses the presence of person and opens 
                             Table 2:Observations from a literature survey
 |Sl.no|Observations from surveys|Requirements|
 |-----|-------------------------|------------|
-|1.|Weight of dustbin|It should be easy for fixed|
+|1.|Weight of dustbin|dustbin should be 10kg (5kg of each box)|
 |2.|Cost|Dustbin should be made within exact budget|
 |3.|Materials to be used|Materials used to made must be light weight and safe|
 
