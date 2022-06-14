@@ -16,7 +16,7 @@ Resturant owner wants a smart bin which senses the presence of person and opens 
 |7.|Weight of dustbin|5kg (of each box)|Constraint|
 |8.|Should the dustbin be user-friendly|Yes|Objective|
 |9.|Dustbin should indicate when the smart garbage bin is full (buzzer or glowing of LED light)|Yes|Function|
-|10.|Dustbin should show the buzzer when there is no power supply|Yes|Function|
+|10.| The LED Light will not glow when there is no power supply in dustbin|Yes|Function|
 
 
 ## 1.2 Basic Survey And Requirements
@@ -69,8 +69,8 @@ Step1:Prepare A List Of Design Functions
 |-----|---------|
 |01|What other features are expected|
 |02|Dustbin should indicate when the smart garbage bin is full (buzzer or glowing of LED light)|
-|03|Dustbin should show the buzzer when there is no power supply|
+|03|The LED light will not glow when there is no power supply in dustbin|
 
 ## Problem Definition Version 1.3:
 
-Design a fully automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 5kg (of each box) . And dimensions of dustbin is 4X4 feet . The dustbin should consume maximum of 10kg and cost should not exceed 3500. The other required features are , dustbin should indicate when the smart garbage bin is full like (buzzer or glowing of LED light) . The dustbin should show the buzzer when there is no power supply.
+Design a fully automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 5kg (of each box) . And dimensions of dustbin is 4X4 feet . The dustbin should consume maximum of 10kg and cost should not exceed 3500. The other required features are , dustbin should indicate when the smart garbage bin is full like (buzzer or glowing of LED light) . The LED Light will not glow when there is no power supply in dustbin.
