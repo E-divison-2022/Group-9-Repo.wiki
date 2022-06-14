@@ -10,7 +10,7 @@ Resturant owner wants a smart bin which senses the presence of person and opens 
 |1.|Dustbin should be automatic or semiautomatic|Dustbin should be fully automatic|Objective|
 |2.|Dustbin should be battery based or electric based|Dustbin should be electric based|Constraint|
 |3.|Size of the dustbin|Size of the dustbin is 4X4 feet|Constraint|
-|4.|How much the dustbin can cost|Within 3500rs|Constraints|
+|4.|How much the dustbin can cost|Within Rs 3500|Constraints|
 |5.|What other features are expected?|It should have indicator to signal when the dustbin is full|Function|
 |6.|Dustbin should be fixed or portable|Dustbin should be fixed|Objective|
 |7.|Weight of dustbin|5kg (of each box)|Constraint|
@@ -54,10 +54,10 @@ Step 1: Prepare a list of design constraints
 |01.|Dustbin should be the weight of 5kg (of each box)|
 |02.|Dimensions 4X4feet|
 |03.|Dustbin should be consume maximum wastage of 10 kg|
-|04.|Cost of the dustbin should be within 3500rs|
+|04.|Cost of the dustbin should be within  Rs 3500|
 
 ## Problem Definition Version 1.2:
-Design a fully automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 5kg (of each box) . And dimensions of dustbin is 4X4 feet . The dustbin should consume maximum of 10kg and cost should not exceed 3500.
+Design a fully automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 5kg (of each box) . And dimensions of dustbin is 4X4 feet . The dustbin should consume maximum wastage of 10kg and cost should not exceed 3500.
 
 
 
@@ -73,4 +73,4 @@ Step1:Prepare A List Of Design Functions
 
 ## Problem Definition Version 1.3:
 
-Design a fully automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 5kg (of each box) . And dimensions of dustbin is 4X4 feet . The dustbin should consume maximum of 10kg and cost should not exceed 3500. The other required features are , dustbin should indicate when the smart garbage bin is full like (buzzer or glowing of LED light) . The LED Light will not glow when there is no power supply in dustbin.
+Design a fully automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 5kg (of each box) . And dimensions of dustbin is 4X4 feet . The dustbin should consume maximum wastage of 10kg and cost should not exceed Rs3500. The other required features are , dustbin should indicate when the smart garbage bin is full like (buzzer or glowing of LED light) . The LED Light will not glow when there is no power supply in dustbin.
