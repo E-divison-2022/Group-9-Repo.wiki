@@ -21,6 +21,5 @@
 |7|Score(-)||-10|-2|-9|-12|
 |8|Total||19|36|22|15|
 
- 4.3  Concept Selection
-![D1](https://user-images.githubusercontent.com/105476759/173495007-c809963e-9be3-4844-9259-31acafdec604.jpeg)
-
+ 4.2 Concept Selection
+![WhatsApp Image 2022-06-14 at 1 47 33 PM](https://user-images.githubusercontent.com/105476517/173529266-a313bd47-95e6-4f6e-82dc-93feb3267851.jpeg)
