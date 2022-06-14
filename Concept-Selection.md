@@ -17,9 +17,9 @@
 |3|Portability|2|
 |4|Use of Standard parts|5|
 |5|Cost|7|++|++|-|+|
-|6|Score(+)|29|27|31|38|
-|7|Score(-)|-10|-12|-9|-2|
-|8|Total|19|15|22|36|
+|6|Score(+)||29|27|31|38|
+|7|Score(-)||-10|-12|-9|-2|
+|8|Total||19|15|22|36|
 
  4.3  Concept Selection
 ![D1](https://user-images.githubusercontent.com/105476759/173495007-c809963e-9be3-4844-9259-31acafdec604.jpeg)
