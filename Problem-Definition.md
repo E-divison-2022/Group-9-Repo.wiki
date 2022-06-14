@@ -15,7 +15,7 @@ Resturant owner wants a smart bin which senses the presence of person and opens 
 |6.|Dustbin should be fixed or portable|Dustbin should be fixed|Objective|
 |7.|Weight of dustbin|5kg (of each box)|Constraint|
 |8.|Should the dustbin be user-friendly|Yes|Objective|
-|9.|Dustbin should indecate when the smart garbage bin is full (buzzer or glowing of LED light)|Yes|Function|
+|9.|Dustbin should indicate when the smart garbage bin is full (buzzer or glowing of LED light)|Yes|Function|
 |10.|Dustbin should show the buzzer when there is no power supply|Yes|Function|
 
 
