@@ -22,4 +22,5 @@
 |8|Total||19|36|22|15|
 
  4.2 Concept Selection
-![WhatsApp Image 2022-06-14 at 1 47 33 PM](https://user-images.githubusercontent.com/105476517/173529266-a313bd47-95e6-4f6e-82dc-93feb3267851.jpeg)
+![pooja expl 9](https://user-images.githubusercontent.com/105476759/178437632-7e571fc5-6ad5-4524-a8a5-b594e3331037.jpeg)
+
