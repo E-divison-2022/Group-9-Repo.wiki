@@ -22,5 +22,6 @@
 |8|Total||19|36|22|15|
 
  4.2 Concept Selection
-![pooja expl 9](https://user-images.githubusercontent.com/105476759/178437632-7e571fc5-6ad5-4524-a8a5-b594e3331037.jpeg)
+![dast](https://user-images.githubusercontent.com/105476580/180992984-8f76ba6e-b995-4bf5-9600-603984fc8be2.jpeg)
+
 
