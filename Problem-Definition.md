@@ -13,7 +13,7 @@ Resturant owner wants a smart bin which senses the presence of person and opens 
 |4.|How much the dustbin can cost|Within Rs 3500|Constraints|
 |5.|What other features are expected?|It should have indicator to signal when the dustbin is full|Function|
 |6.|Dustbin should be fixed or portable|Dustbin should be fixed|Objective|
-|7.|Weight of dustbin|5kg (of each box)|Constraint|
+|7.|Weight of dustbin|2kg (of each box)|Constraint|
 |8.|Should the dustbin be user-friendly|Yes|Objective|
 |9.|Dustbin should indicate when the smart garbage bin is full (buzzer or glowing of LED light)|Yes|Function|
 |10.| The LED Light will not glow when there is no power supply in dustbin|Yes|Function|
