@@ -22,6 +22,7 @@
 |8|Total||19|36|22|15|
 
  4.2 Concept Selection
-![dast](https://user-images.githubusercontent.com/105476580/180992984-8f76ba6e-b995-4bf5-9600-603984fc8be2.jpeg)
+
+![rsm](https://user-images.githubusercontent.com/105476759/181004297-4fdda668-4e75-4f83-9b75-44cab3f31688.jpeg)
 
 
