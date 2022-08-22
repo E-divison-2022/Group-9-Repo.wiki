@@ -10,7 +10,7 @@ Resturant owner wants a smart bin which senses the presence of person and opens 
 |1.|Dustbin should be automatic or semiautomatic|Dustbin should be semi automatic|Objective|
 |2.|Dustbin should be battery based or electric based|Dustbin should be battery based|Constraint|
 |3.|Size of the dustbin|Size of the dustbin is 40cm*20cm |Constraint|
-|4.|How much the dustbin can cost|Within Rs 3500|Constraints|
+|4.|How much the dustbin can cost|Within Rs 3500/-|Constraints|
 |5.|What other features are expected?|It should have indicator to signal when the dustbin is full|Function|
 |6.|Dustbin should be fixed or portable|Dustbin should be fixed|Objective|
 |7.|Weight of dustbin|1kg (of each box)|Constraint|
