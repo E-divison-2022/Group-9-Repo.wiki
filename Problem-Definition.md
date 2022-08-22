@@ -56,7 +56,7 @@ Step 1: Prepare a list of design constraints
 |04.|Cost of the dustbin should be within  Rs 3500/-|
 
 ## Problem Definition Version 1.2:
-Design a semi automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 1kg (of each box) . And dimensions of dustbin is 40 cm*20cm . The dustbin should consume maximum wastage of 2kg and cost should not exceed Rs 3500.
+Design a semi automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 1kg (of each box) . And dimensions of dustbin is 40 cm*20cm . The dustbin should consume maximum wastage of 2kg and cost should not exceed Rs 3500/-.
 
 
 
@@ -72,5 +72,5 @@ Step1:Prepare A List Of Design Functions
 
 ## Problem Definition Version 1.3:
 
-Design a semi automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 1kg (of each box) . And dimensions of dustbin is 40cm*20cm  . The dustbin should consume maximum wastage of 2kg and cost should not exceed Rs3500. The other required features are LED bulb should glow when the smart garbage bin is full. The LED bulb will not glow when smart garbage bin is not
+Design a semi automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 1kg (of each box) . And dimensions of dustbin is 40cm*20cm  . The dustbin should consume maximum wastage of 2kg and cost should not exceed Rs3500/-. The other required features are LED bulb should glow when the smart garbage bin is full. The LED bulb will not glow when smart garbage bin is not
 full.
