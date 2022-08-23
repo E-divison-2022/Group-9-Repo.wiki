@@ -90,7 +90,7 @@ T=0.144*1.2
 
  =0.17kg-cm
 
- Adapter Selection for Servo motor 
+ Battery Selection for Servo motor 
 
 1 motor->5V->220mA
 
@@ -98,7 +98,7 @@ FOS =1.2
 
      1.2*220mA= 264mA
 
- 5V,0.26A Adapter
+ 5V,0.26A Battery 
 
  Power = Voltage * Current
 
