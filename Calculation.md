@@ -4,15 +4,15 @@ Front and back side
 
 l=40cm  b=25cm h=0.4cm
 
-V=l*b*h
+V=l * b * h
 
- =40*25*0.4
+ =40 * 25 * 0.4
 
-=400cm
+=400cm^3
 
-= 2*400cm
+= 2*400
 
-=800cm
+=800cm^3
 
 Mass=Volume*Density 
 
@@ -24,17 +24,17 @@ Side part
 
 l=20cm b=25cm h=0.4cm
 
-V=l*b*h
+V=l * b * h
 
- =20*25*0.4
+ =20 * 25 * 0.4
 
- =200cm
+ =200cm^3
 
  =200cm*3
 
- =600cm
+ =600cm^3
 
-M=V*B
+M=V*D
 
  =600*1.15
 
@@ -44,13 +44,13 @@ Base part
 
 l=40cm b=20cm h=0.4cm
 
-V=l*b*h
+V=l * b * h
 
- =40*20*0.4
+ =40 * 20 * 0.4
 
- =320cm
+ =320cm^3
 
-M=V*B
+M=V*D
 
  =320*1.15
 
@@ -60,17 +60,19 @@ Flap part
 
 l=42cm b=21cm h=0.4cm
 
-V=l*b*h
+V=l * b * h
 
- =42*21*0.4
+ =42 * 21 * 0.4
 
- =352.8cm
+ =352.8cm^3
 
-M=V*B
+M=V*D
 
  =352.8*0.69
 
  =243.432g
+
+ Total Mass of bin = 920+690+368+243.432=2221.432g=2.21kg 
 
 Load of motor
 
@@ -86,8 +88,22 @@ Torque
  
 T=0.144*1.2
 
- =0.17kgcm
+ =0.17kg-cm
 
-Servo motor 
+ Adapter Selection for Servo motor 
 
-__V=5v I=220mA
+1 motor->5V->220mA
+
+FOS =1.2
+
+     1.2*220mA= 264mA
+
+ 5V,0.26A Adapter
+
+ Power = Voltage * Current
+
+ Power of Servo motor = 5 *0.26 =1.32W
+
+ Power of Arduino = 5 * 0.5 = 2.5W
+
+ Total Power = 1.32 + 2.5 = 3.82W
