@@ -75,22 +75,30 @@ M=V*D
  Total Mass of bin = 920+690+368+243.432=2221.432g=2.21kg 
 
 Load of motor
+ 
+l=21cm b=21cm h=0.4cm
 
-M=243.432g=0.24kg
+V= l * b * h
+  
+  =21 * 21 * 0.4 
+ 
+  =176.4 cm^3
+
+M=176.4*0.69=121.716g=0.121kg
 
 Force
 
-F=0.24 * 0.4 * 1.5
+F=0.12 * 0.4 * 1.5
 
- =0.144N
+ =0.072N
 
 Torque
  
-T=0.144*1.2
+T=0.072*1.2
 
- =0.17kg-cm
+ =0.085kg-cm
 
- Battery Selection for Servo motor 
+Adapter Selection for Servo motor 
 
 1 motor->5V->220mA
 
