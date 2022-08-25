@@ -2,10 +2,10 @@
 
 |Sl.no|Objective|Weights|
 |-----|---------|-------|
-|1|Safety|10|
-|2|Ease of use|8|
-|3|Portability|2|
-|4|Use of standard parts|5|
+|1|Ease of use|10|
+|2|Use of standard parts|8|
+|3|portability|2|
+|4|safety|5|
 |5|Cost|7|
 
 
