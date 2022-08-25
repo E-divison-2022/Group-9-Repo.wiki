@@ -12,7 +12,7 @@
  4.2 Pugh Chart
 |SI.NO|Design Objective|Weightage|Design 1|Design 2|Design 3|Design 4|
 |-----|----------------|---------|--------|--------|--------|--------|
-|1|Safety|10|+|++|+|-|
+|1|Safety|10|+|datum|+|-|
 |2|Ease of use|8|-|++|++|+|
 |3|Portability|2|-|-|-|-|
 |4|Use of Standard parts|5|+|+|+|+|
