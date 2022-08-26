@@ -114,7 +114,7 @@ FOS =1.2
 
  Power of Arduino = 5 * 0.5 = 2.5W
 
- Power consumed by 2 led = 2.2 * 0.20
-                        =0.44*2=0.88W
+ Power consumed by 2 led = 2.2 * 0.020
+                        =0.044*2=0.088W
 
- Total Power = 1.32 + 2.5 + 0.88= 4.7 W
+ Total Power = 1.32 + 2.5 + 0.088= 3.9W
