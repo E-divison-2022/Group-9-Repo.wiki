@@ -11,12 +11,12 @@ Resturant owner wants a smart bin which senses the presence of person and opens 
 |2.|Dustbin should be battery based or electric based|Dustbin should be battery based|Constraint|
 |3.|Size of the dustbin|Size of the dustbin is 40cmx20cmx25cm|Constraint|
 |4.|How much the dustbin can cost|Within Rs 3500/-|Constraints|
-|5.|What other features are expected?|It should have indicator to signal when the dustbin is full|Function|
+|5.|How should waste be segregated?|soil moisture sensor to be used for segregation|Function|
 |6.|Dustbin should be fixed or portable|Dustbin should be fixed|Objective|
 |7.|Weight of dustbin|1kg (of each box)|Constraint|
 |8.|Should the dustbin be user-friendly|Yes|Objective|
 |9.|LED bulb should glow when the smart garbage bin is full|Yes|Function|
-|10.| The LED bulb will not glow when the Smart garbage bin is not full |Yes|Function|
+
 
 
 ## 1.2 Basic Survey And Requirements
@@ -66,11 +66,11 @@ Step 1:Prepare A List Of Design Functions
                       Table 5: Identified Functions
 |Sl.No|Functions|
 |-----|---------|
-|01|What other features are expected|
-|02|LED bulb should glow when the smart garbage bin is full|
-|03|The LED bulb will not glow when smart garbage bin is not full|
+|01|Using flap opening mechanism to separate dry and wet waste|
+|02|LED bulb will glow when the smart garbage bin is full|
+|03|storing the waste|
+
 
 ## Problem Definition Version 1.3:
 
-Design a semi automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 1kg (of each box) . And dimensions of dustbin is 40cmx20cmx25cm . The dustbin should consume maximum wastage of 2kg and cost should not exceed Rs3500/-. The other required features are LED bulb should glow when the smart garbage bin is full. The LED bulb will not glow when smart garbage bin is not
-full.
+Design a semi automatic smart garbage bin which is able to identify the dry and wet waste . It should be fixed and user-friendly.The weight of the dustbin is 1kg (of each box) . And dimensions of dustbin is 40cmx20cmx25cm . The dustbin should consume maximum wastage of 2kg and cost should not exceed Rs3500/-.The flap opening mechanism using soil moisture sensor is to be used while separating wet and dry waste .LED bulb will glow when the smart garbage bin is full.
