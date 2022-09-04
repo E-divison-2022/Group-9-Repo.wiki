@@ -1,6 +1,5 @@
-### 2 Problem Definition
+### Need statement
  
-Need Statement
 Resturant owner wants a smart bin which senses the presence of person and opens the bin.and also seperate  wet and dry waste.
 
 
